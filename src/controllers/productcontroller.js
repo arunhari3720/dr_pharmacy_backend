@@ -1,5 +1,5 @@
 
-const Product = require("../models/Product");
+const Product = require("../models/product");
 const mongoose = require("mongoose");
 
 // Create Product / Category / Brand / Manufacturer
